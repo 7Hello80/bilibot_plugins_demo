@@ -1,0 +1,12 @@
+{
+    "name": "demo",
+    "version": "1.0.0",
+    "description": "插件demo",
+    "author": "B站机器人开发团队",
+    "type": "base",
+    "repository": "",
+    "license": "MIT",
+    "enabled": true,
+    "load_order": 0,
+    "dependencies": []
+}

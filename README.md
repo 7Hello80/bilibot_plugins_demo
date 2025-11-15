@@ -1,2 +1,20 @@
-# bilibot_plugins_demo
-Bilibili_PrivateMessage_Bot插件demo
+# demo
+
+插件demo
+
+## 功能说明
+
+这是一个 base 类型的插件。
+
+## 安装
+
+1. 将本插件复制到 `plugins` 目录
+2. 在管理面板中启用插件
+
+## 配置
+
+暂无特殊配置。
+
+## 使用方法
+
+插件加载后自动生效。
